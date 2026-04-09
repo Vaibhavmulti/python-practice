@@ -1,0 +1,7 @@
+name: cs197lec2
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - tqdm
+prefix: /opt/homebrew/Caskroom/miniconda/base/envs/cs197lec2
